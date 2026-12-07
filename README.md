@@ -79,7 +79,7 @@ Internal identifiers in some filenames reflect the research code's development h
 | ADReSSo | English | NC vs. AD |
 | NCMMSC | Chinese | NC vs. AD |
 | TAUKADIAL | English and Chinese | NC vs. MCI |
-| SMU-Cog (external cohort) | Chinese | NC vs. (MCI + AD) |
+| SMU-Cog (external cohort) | Chinese | NC vs. MCI |
 
 The public datasets are subject to their respective access terms. The independent SMU-Cog cohort and participant-level data are not distributed in this repository.
 
